@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie SMP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            margin: 0; padding: 20px; background-color: #030303;
+            color: white; font-family: 'Poppins', sans-serif;
+            text-align: center; min-height: 100vh;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+        }
+
+        /* CHỮ CẦU VỒNG CHẠY SÓNG BIỂN */
+        h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 5rem;
+            text-transform: uppercase;
+            margin: 0;
+            /* Dải màu cầu vồng */
+            background: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3, #ff0000);
+            background-size: 300% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            /* Animation chạy sóng */
+            animation: rainbow-wave 4s linear infinite;
+        }
+
+        @keyframes rainbow-wave {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+
+        .ip-container {
+            background: rgba(255, 255, 255, 0.1); padding: 15px; border-radius: 10px;
+            margin: 20px 0; border: 1px solid #444; width: 300px;
+        }
+
+        .btn {
+            display: inline-block; padding: 12px 25px; margin: 10px;
+            background: linear-gradient(45deg, #ff9f43, #ff5252); color: white;
+            text-decoration: none; border-radius: 5px; font-weight: bold; border: none; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>COOKIE SMP</h1>
+    <p>Cộng đồng sinh tồn chuyên nghiệp</p>
+
+    <div class="ip-container">
+        <strong>IP: Play1.nvnmc.top:25589</strong>
+    </div>
+
+    <a href="#" class="btn" onclick="alert('Đã copy IP!')">Chơi Ngay</a>
+    <a href="https://discord.gg" class="btn">Discord</a>
+
+</body>
+</html>
